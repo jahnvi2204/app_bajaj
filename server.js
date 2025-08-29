@@ -12,10 +12,10 @@ app.use(express.json({ limit: '10mb' }));
 
 // Your personal details - UPDATE THESE WITH YOUR ACTUAL DETAILS
 const USER_INFO = {
-    full_name: "john_doe", // Replace with your actual name in lowercase
-    birth_date: "17091999", // Replace with your actual birth date in ddmmyyyy format
-    email: "john@xyz.com", // Replace with your actual email
-    roll_number: "ABCD123" // Replace with your actual roll number
+    full_name: "jahnvi saxena", // Replace with your actual name in lowercase
+    birth_date: "02012005", // Replace with your actual birth date in ddmmyyyy format
+    email: "saxenajahnvi7@gmail.com", // Replace with your actual email
+    roll_number: "22BCE10086" // Replace with your actual roll number
 };
 
 // Helper function to categorize input data
